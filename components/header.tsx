@@ -28,7 +28,7 @@ export default function Header({ onLogout }: HeaderProps) {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
-            <Link href="#historico" className="hover:opacity-80 transition-opacity font-medium">
+            <Link href="/historico" className="hover:opacity-80 transition-opacity font-medium">
               Histórico
             </Link>
             <Link href="#tecnologias" className="hover:opacity-80 transition-opacity font-medium">
@@ -61,7 +61,7 @@ export default function Header({ onLogout }: HeaderProps) {
         {isOpen && (
           <nav className="md:hidden pb-4 space-y-2">
             <Link
-              href="#historico"
+              href="/historico"
               className="block px-4 py-2 hover:bg-accent hover:text-accent-foreground rounded transition-colors"
             >
               Histórico
